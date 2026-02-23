@@ -16,3 +16,15 @@ Flask + Vanilla JS приложение для управления пользо
 cd backend
 pip install flask flask-sqlalchemy flask-cors
 python app.py
+Сервер: http://localhost:5000
+
+### Фронтэнд
+Открыть frontend/index.html в браузере
+
+📡 API Эндпоинты
+GET /users — список пользователей
+
+GET /users/<id> — пользователь по ID
+
+POST /users — создать пользователя
+
