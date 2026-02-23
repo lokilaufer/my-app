@@ -10,7 +10,7 @@ cd backend
 pip install flask flask-sqlalchemy flask-cors
 python app.py
 Сервер: http://localhost:5000
-Фронтенд
+### Фронтэнд
 Открыть frontend/index.html в браузере
 
 Эндпоинты API
